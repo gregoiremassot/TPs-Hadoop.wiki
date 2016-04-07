@@ -4,6 +4,7 @@
 
 C'est un code Hadoop qui prend en entrée un graphe de pages web et qui donne en sortie le PageRank de chaque page calculé en fonction du nombre relatif de liens pointant vers la page web en question, selon l'algorithme historique (mais simplifié) de Google.
 
+Hadoop est un programme open-source permettant de traiter rapidement un grand volume de données sur des Data Centers. Hadoop est très en vogue depuis quelques années avec l'essor du Big Data.
 ## Avec quels outils ?
 
 Le programme est écrit en Java muni des bibliotheques [Hadoop](http://hadoop.apache.org/). On ajoute des scripts shell pour automatiser l'exécution du programme.
