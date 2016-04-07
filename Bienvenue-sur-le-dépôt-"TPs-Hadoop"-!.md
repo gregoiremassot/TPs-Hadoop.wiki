@@ -2,7 +2,7 @@
 
 ## C'est quoi ?
 
-C'est un code Hadoop qui prends en entrée un graphe de pages web et qui donne en sortie le PageRank de chaque page calculé en fonction du nombre de liens pointant vers la page web en question, selon l'algorithme historique (mais simplifié) de Google.
+C'est un code Hadoop qui prends en entrée un graphe de pages web et qui donne en sortie le PageRank de chaque page calculé en fonction du nombre relatif de liens pointant vers la page web en question, selon l'algorithme historique (mais simplifié) de Google.
 
 ## Avec quels outils ?
 
