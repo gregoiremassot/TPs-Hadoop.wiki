@@ -6,10 +6,10 @@ C'est un code Hadoop qui prend en entrée un graphe de pages web et qui donne en
 
 ## Avec quels outils ?
 
-Le programme est écrit en Java muni des bibliotheques Hadoop. On ajoute des scripts shell pour automatiser l'exécution du programme.
+Le programme est écrit en Java muni des bibliotheques [Hadoop](http://hadoop.apache.org/). On ajoute des scripts shell pour automatiser l'exécution du programme.
 
-Les tests sont effectués sous VirtualBox avec la machine virtuelle CDH 5.4 de Cloudera.
+Les tests sont effectués sous VirtualBox avec [la machine virtuelle CDH 5.4 de Cloudera.](http://www.cloudera.com/downloads/cdh/5-6-0.html)
 
 ## À quelle occasion ?
 
-Ce programme était le rendu de la partie "Hadoop" du cours Big Data à l'école des Mines. Je l'ai réalisé en Novembre 2015
+Ce programme était le rendu de la partie "Hadoop" du cours Big Data à [l'École des Mines](http://www.mines-stetienne.fr/). Je l'ai réalisé en Novembre 2015
