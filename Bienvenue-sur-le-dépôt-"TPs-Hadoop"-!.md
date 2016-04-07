@@ -7,7 +7,7 @@ C'est un code [Hadoop](http://hadoop.apache.org/) qui prend en entrée un graphe
 Hadoop est un programme open-source permettant de traiter rapidement un grand volume de données sur des Data Centers. Hadoop est très en vogue depuis quelques années avec l'essor du Big Data.
 ## Avec quels outils ?
 
-Le programme est écrit en Java muni des bibliotheques Hadoop. On ajoute des scripts shell pour automatiser l'exécution du programme.
+Le programme est écrit en Java muni des bibliothèques Hadoop. On ajoute des scripts shell pour automatiser l'exécution du programme.
 
 Les tests sont effectués sous VirtualBox avec [la machine virtuelle CDH 5.4 de Cloudera.](http://www.cloudera.com/downloads/cdh/5-6-0.html)
 
