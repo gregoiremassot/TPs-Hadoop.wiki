@@ -1,3 +1,5 @@
+![](https://github.com/gregoiremassot/TPs-Hadoop/blob/master/Screenshots/Screenshot_1.PNG)
+
 ## What is it ?
 
 It is a Java Hadoop code taking a graph of webpages as input and returning the PageRank of each page, which depends on the relative number of hyperlinks linking to the page, reproducing the historical Google algorithm in a simplistic way.
