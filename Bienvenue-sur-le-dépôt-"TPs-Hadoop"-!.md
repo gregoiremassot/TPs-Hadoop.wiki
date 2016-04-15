@@ -1,3 +1,5 @@
+# Machine virtuelle Cloudera CDH 5.4 : [lien](https://www.dropbox.com/sh/hdqglgxejp0upnr/AABs2K89AuIB5Es_7lVe-4eNa?dl=0)
+
 ![](https://github.com/gregoiremassot/TPs-Hadoop/blob/master/Screenshots/Screenshot_1.PNG)
 
 ## C'est quoi ?
