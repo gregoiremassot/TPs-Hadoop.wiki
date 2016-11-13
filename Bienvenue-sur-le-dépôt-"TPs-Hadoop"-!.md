@@ -4,7 +4,7 @@
 
 ## C'est quoi ?
 
-C'est un code [Hadoop](http://hadoop.apache.org/) qui prend en entrée un graphe de pages web et qui donne en sortie le PageRank de chaque page calculé en fonction du nombre relatif de liens pointant vers la page web en question, selon l'algorithme historique (mais simplifié) de Google.
+C'est un code MapReduce qui prend en entrée un graphe de pages web et qui donne en sortie le PageRank de chaque page calculé en fonction du nombre relatif de liens pointant vers la page web en question, selon l'algorithme historique (mais simplifié) de Google.
 
 Hadoop est un programme open-source permettant de traiter rapidement un grand volume de données sur des Data Centers. Hadoop est très en vogue depuis quelques années avec l'essor du Big Data.
 ## Avec quels outils ?
